@@ -9,7 +9,7 @@
 
 <samp>⬇️ <strong>Check out</strong> my latest projects!</samp>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vivaldi)](https://wolfey.me/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge)](https://wolfey.me/)
 ![Discord](https://img.shields.io/badge/woolfey-7289DA?style=for-the-badge&logo=Discord&logoColor=white)
 
 </td>
@@ -19,5 +19,3 @@
 <samp><strong>🔨 Currently building with:</strong> Next.js, shadcn/ui, Neon, Prisma, better-auth and Vercel</samp>
 
 </td>
-
-</details>
