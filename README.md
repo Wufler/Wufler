@@ -13,6 +13,6 @@
 
   <h1>Some of my projects I like</h1>
 
-<a href="https://zeronetwork.wolfey.me"><img height="100" src="images/zeronetwork.png" alt="Minecraft server website where me and my friend host and play together with other players." /></a><a href="https://compressor.wolfey.me"><img height="100" src="images/compressor.png" alt="Compressor" /></a><br /><a href="https://free.wolfey.me"><img height="100" src="images/egfree.png" alt="Free games on the Epic Games Store, mobile included." /></a>
+<a href="https://zeronetwork.wolfey.me"><img height="100" src="images/zeronetwork.png" alt="Minecraft server website where me and my friend host and play together with other players." /></a><a href="https://compressor.wolfey.me"><img height="100" src="images/compressor.png" alt="Compress your huge video files into smaller ones." /></a><a href="https://free.wolfey.me"><img height="100" src="images/egfree.png" alt="Free games on the Epic Games Store, mobile included." /></a>
 
 </div>
