@@ -6,7 +6,7 @@
   </h3>
 
   <p>
-   I like to build applications that can be used on the web for people to use. You can checkout all my projects that I have worked on throughout the years and my contacts here:
+   I like to build applications that can be used on the web. You can explore all of my projects that I've worked on over the years, along with my contact information here:
   </p>
 
 <a href="https://wolfey.me"><img height="125" src="images/projects.png" alt="All projects that I have worked on and some more information about me." /></a>
